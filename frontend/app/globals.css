@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 15% 10%, rgba(59, 130, 246, 0.22), transparent 55%),
+    radial-gradient(1000px 600px at 85% 15%, rgba(168, 85, 247, 0.18), transparent 50%),
+    radial-gradient(900px 600px at 50% 95%, rgba(16, 185, 129, 0.12), transparent 55%),
+    #070A12;
+  color: #e5e7eb;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.35);
+}
