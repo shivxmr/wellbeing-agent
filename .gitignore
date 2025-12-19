@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.log
+
+# Next.js
+node_modules/
+.next/
+
+prd.md
+.idea/
+.vscode/
+.DS_Store
