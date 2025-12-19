@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ritual-breathing",
+    "title": "5-Minute Breathing Reset",
+    "summary": "Guided diaphragmatic breathing to lower stress markers.",
+    "tags": ["stress", "breathing", "mindfulness"],
+    "body": "Find a comfortable seat, inhale for 4 counts, hold for 4, exhale for 6. Repeat for five cycles."
+  },
+  {
+    "id": "micro-movements",
+    "title": "Desk-Friendly Mobility Flow",
+    "summary": "Three light stretches to release tension during work sprints.",
+    "tags": ["mobility", "lower_back", "energy"],
+    "body": "Neck rolls for 30 seconds, seated spinal twist for each side, and standing quad stretch for 45 seconds per leg."
+  },
+  {
+    "id": "gratitude-journal",
+    "title": "Evening Gratitude Prompt",
+    "summary": "Reflective journaling to reinforce positive affect before sleep.",
+    "tags": ["gratitude", "sleep", "journaling"],
+    "body": "List three moments that brought calm or joy today, and note one intention for tomorrow."
+  },
+  {
+    "id": "hydration-reminder",
+    "title": "Midday Hydration Check-In",
+    "summary": "Simple prompts to maintain hydration for sustained focus and mood stability.",
+    "tags": ["hydration", "focus", "energy"],
+    "body": "Assess your water intake since morning—aim for 8 oz now if under target. Infuse with lemon or herbs for variety."
+  },
+  {
+    "id": "nature-walk",
+    "title": "10-Minute Outdoor Reset",
+    "summary": "A brief walk in nature to boost endorphins and clear mental fog.",
+    "tags": ["exercise", "nature", "mood"],
+    "body": "Step outside for a slow walk, noticing five sensory details (sights, sounds, smells). Breathe deeply with each step."
+  },
+  {
+    "id": "mindful-eating",
+    "title": "Pause & Savor Meal Ritual",
+    "summary": "Mindful eating practice to enhance digestion and emotional satisfaction from food.",
+    "tags": ["nutrition", "mindfulness", "digestion"],
+    "body": "Before eating, take three slow breaths. Chew each bite 20 times, appreciating flavors and textures without distractions."
+  },
+  {
+    "id": "guided-meditation",
+    "title": "Quick Loving-Kindness Practice",
+    "summary": "Short meditation to cultivate compassion and reduce self-criticism.",
+    "tags": ["meditation", "self-compassion", "anxiety"],
+    "body": "Sit quietly, repeat silently: 'May I be well, may I be peaceful.' Extend to a loved one, then a neutral person, for 3 minutes."
+  },
+  {
+    "id": "connection-prompt",
+    "title": "Reach Out & Connect",
+    "summary": "A nudge to foster social bonds for emotional resilience.",
+    "tags": ["relationships", "social", "loneliness"],
+    "body": "Text or call one friend or family member with a genuine check-in: 'How's your day going?' Listen actively without fixing."
+  },
+  {
+    "id": "digital-detox",
+    "title": "Screen-Free Wind-Down",
+    "summary": "Evening ritual to unplug and improve sleep quality.",
+    "tags": ["sleep", "digital_wellbeing", "relaxation"],
+    "body": "Set devices aside 30 minutes before bed. Read a physical book or listen to soft music instead."
+  },
+  {
+    "id": "affirmation-boost",
+    "title": "Morning Affirmation Anchor",
+    "summary": "Daily positive statements to build confidence and set a grounded tone.",
+    "tags": ["affirmations", "confidence", "morning_routine"],
+    "body": "Stand tall, look in the mirror, and say aloud: 'I am capable and kind to myself today.' Repeat twice with conviction."
+  }
+]
